@@ -1,6 +1,6 @@
-# Algorithms 18(8) 480 — Reproducibility Notebook (Paper‑Matched Implementation)
+# Algorithms 18(8) 480 — Reproducibility Notebook (Paper‑ Implementation)
 
-This repository contains a **paper‑matched reproducibility implementation** in a single Jupyter notebook:
+This repository contains a **paper‑reproducibility implementation** in a single Jupyter notebook:
 
 - `algorithms_18_480_repro_final.ipynb`
 
@@ -40,7 +40,7 @@ Hamza, R. (2025). A Quantum-Resistant FHE Framework for Privacy-Preserving Image
 - **PQC KEM**: ML‑KEM‑512 / Kyber‑512 backend (auto‑detected; self‑tested)
 - **Session key derivation**: HKDF
 - **Authenticated channel**: AES‑256‑GCM
-- **FHE**: CKKS with paper‑matched parameters:
+- **FHE**: CKKS with paper‑ parameters:
   - `poly_modulus_degree = 8192`
   - modulus chain `[31, 26, 26, 26]`
   - global scale `2**26`
